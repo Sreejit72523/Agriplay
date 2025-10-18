@@ -1,0 +1,224 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f8f8f8;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1a3e2a;
+  color: white;
+  padding: 12px 40px;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-logo {
+  height: 40px;
+  width: auto;
+  border-radius: 6px;
+}
+
+.nav-links a {
+  color: white;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+.nav-links a:hover {
+  color: #ffb100;
+}
+
+/* Hero Section */
+.hero {
+  background: url("images/farm-bg.jpg") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+  text-align: center;
+  color: white;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background:#4C763B;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  background: #7B542F;
+  padding: 40px;
+  border-radius: 16px;
+  max-width: 800px;
+}
+
+.hero-title {
+  font-size: 2.3rem;
+  font-weight: 700;
+  line-height: 1.3;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  text-align: center;
+  color: #41A67E;
+}
+
+.title-logo {
+  height: 70px;
+  width: auto;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.hero-subtitle {
+  margin: 15px 0 25px;
+  font-size: 1.1rem;
+}
+
+.btn {
+  background: #ff7b00;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.btn:hover {
+  background: #e86a00;
+}
+
+/* Signup Section */
+.signup {
+  background: #B0CE88;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.signup h2 {
+  color: #1a3e2a;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.signup p {
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.signup-form input {
+  padding: 10px;
+  width: 280px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.signup-form button {
+  background: #1a3e2a;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.signup-form button:hover {
+  background: #14582b;
+}
+
+/* Info Section */
+.info {
+  background: #f0f8f3;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.info h2 {
+  color: #1a3e2a;
+  margin-bottom: 15px;
+}
+
+.info p {
+  color: #555;
+  max-width: 700px;
+  margin: 0 auto 25px;
+  line-height: 1.6;
+}
+
+/* Footer */
+.footer {
+  background: #1a3e2a;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.newsletter input {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  margin-right: 10px;
+}
+
+.social a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+.social a:hover {
+  color: #ffb100;
+}
+
+.copy {
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 1.8rem;
+  }
+  .title-logo {
+    height: 50px;
+  }
+}
